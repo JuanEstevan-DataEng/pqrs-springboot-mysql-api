@@ -1,0 +1,20 @@
+# Maven / build output
+**/target/
+build/
+
+# Course report (kept local, not published)
+*.pdf
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+.DS_Store
+Thumbs.db
